@@ -1,6 +1,6 @@
-desk-display 6 2.3
-3615072
-5bbfc11b103ff7e7985e93660e5917f41ad81bc1cc41761f46cd73f58e2a7679
-desk-display-2.3.bin
-Reads jokes and more aloud. Press right on the Updates page to check again. Finds new versions sooner.
-MEUCIDx9jC3qD3sNXbZ9fhv0SBqgF5HIfaZBBalL6OBGPPUcAiEAmq7bLUa0XYd1P9UQthliA1+6wsVbGSL6unm0Qj32QdE=
+desk-display 8 2.5
+3619008
+62a0815c1f61f74049caaee172d7b7b6ac658199233277a5af20e333f13435bf
+desk-display-2.5.bin
+Jokes are ready to read with no wait. More free memory, which should stop the restarts.
+MEUCIGDSwEYFLETi4EdwAvO2r4eGXa29802MULQEbeZ6VyAYAiEA/6L9PdtZVG6jJV5s9yappTZlmDZI/86ScBAcJ4qcTMA=
