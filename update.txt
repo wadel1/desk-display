@@ -1,6 +1,6 @@
-desk-display 4 2.1
-3607008
-ff2f75f015f836c80f395da67c55349638d9cdb83c48bcf4f8cf166cae7b32b8
-desk-display-2.1.bin
-Fixes downloads that stopped in the last version. Check for updates on the display itself.
-MEUCIG32uGUOk5pwYuzhpEJkSI/ipb3J0hQyJ7cSzjpmsbhEAiEA27AxHQMxc8OHPrUkbtnaholdCA5M7a4Uh0E3Wy4pABE=
+desk-display 5 2.2
+3614704
+1752a961341850b2ab3a8ed038860d275659cf9980ab2b3cf7ffd6f79162f1da
+desk-display-2.2.bin
+Reads jokes, quotes, verses, facts and history aloud. Uses less memory.
+MEUCIQCjK40Rtlm9SeLpmeN+R0JkV7uRbYvx0zr8ghYF2YsYNgIgLrm7eywbBqHfeL3ohik/JmAbw0Gsmktkm+C9Sin5FvQ=
