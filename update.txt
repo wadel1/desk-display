@@ -1,6 +1,6 @@
-desk-display 11 2.8
-3692992
-9a2e1d2bb0a6679d86adae7315210140fd631878e29ae09275e030095ad3714e
-desk-display-2.8.bin
-New How it is running section, short state names, and What if is gone.
-MEUCIQDEyaQE6Hf3CEngBr6hHn/ylpNiDwqfM2/ycuqYbyQ6DAIgNY5y5nZdAgWv3PjEb9vbSvog/3H35s11Qp5blM1h9v8=
+desk-display 12 2.9
+3721728
+5a185562f0a8f70fbec9cbb635458b7aa59b040b924cc37b69e72c16e096f6f7
+desk-display-2.9.bin
+Follow your sports teams, hands-free jokes, and a steadier button beep.
+MEQCIHIRYG4m2kCjzyFBRBNgRZwmYDvngv5Dz+Fb9MgWOg3aAiBwApxaEzFbZahpMph05G5ssh8sf0SWA0UrUhJ4BDZu2g==
