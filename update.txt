@@ -1,6 +1,6 @@
-desk-display 2
-3594560
-fff3603c4444f7696df38b6806b07cc8439acc3453f50872e68d76848a4480d5
-desk-display-2.bin
-Test of updating over the internet. Nothing else has changed.
-MEUCIQD4OLgDfrnwXtxr5xp+wofxw3IqmxCWxOJb7Fqt9rpGBwIgIswGNL9rWVGE/XkgKx8qDsARH3WzUVtqzmnG+7CBX/E=
+desk-display 3
+3604416
+a8a1c1d770d20038f8888f2713fcdd32e006c7114433e69f9986c1854d13bc37
+desk-display-3.bin
+Sound with volume and switches, faster buttons, and the version number at the top of the settings page.
+MEYCIQDV/37H47Sl15GNTR0GEo0phoafUo+0jMaEifg/i3/8zAIhAPs7ukA3BNOoeU6Tzq9L82ZpL0OT22k1JfXMPACSW9kp
