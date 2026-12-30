@@ -1,6 +1,6 @@
-desk-display 9 2.6
-3624208
-c555cde84cd90e26952982fd39d45fbafc40dbf87a5e156a004a9b02ac3d3e19
-desk-display-2.6.bin
-New performance page: processor, memory, temperature, Wi-Fi and running time.
-MEUCIQDVJ+OQbnysg3bE19WRft0BOmiUDTxaONDjpzNqXtBckwIgf8ropylDatSgivD9pSfYZAG5ORCJXi/wzagqP9ecW4A=
+desk-display 10 2.7
+3700704
+3bd396f86f3b2091dc3055be97fec5c11c7297f9bdd12c7757e2258a9e6d0fcd
+desk-display-2.7.bin
+Safer connections for your keys and calendar, faster stock prices and more working memory.
+MEYCIQCeQbsezzBpASwUn//QPqlgIh1J1b8dCXCZx6zrfo6VfAIhAPYH6++QIV8+K4Z9zNKfSDLuvJIkL87sFtvU5YzzwQO+
