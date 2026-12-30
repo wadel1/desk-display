@@ -1,6 +1,6 @@
-desk-display 5 2.2
-3614704
-1752a961341850b2ab3a8ed038860d275659cf9980ab2b3cf7ffd6f79162f1da
-desk-display-2.2.bin
-Reads jokes, quotes, verses, facts and history aloud. Uses less memory.
-MEUCIQCjK40Rtlm9SeLpmeN+R0JkV7uRbYvx0zr8ghYF2YsYNgIgLrm7eywbBqHfeL3ohik/JmAbw0Gsmktkm+C9Sin5FvQ=
+desk-display 6 2.3
+3615072
+5bbfc11b103ff7e7985e93660e5917f41ad81bc1cc41761f46cd73f58e2a7679
+desk-display-2.3.bin
+Reads jokes and more aloud. Press right on the Updates page to check again. Finds new versions sooner.
+MEUCIDx9jC3qD3sNXbZ9fhv0SBqgF5HIfaZBBalL6OBGPPUcAiEAmq7bLUa0XYd1P9UQthliA1+6wsVbGSL6unm0Qj32QdE=
