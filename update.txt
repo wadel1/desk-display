@@ -1,6 +1,6 @@
-desk-display 16 3.0-alpha4
-3772416
-db5632f6f3d54552c69be7b90d0631d5e993015674762b5f577e0adb9b7e0a1d
-desk-display-3.0-alpha4.bin
-Much shorter waits between the parts of the morning briefing.
-MEQCIGAc2fI9XzxyS+a5rZNwCX5po/TVl4QzY+oRLypqXLYcAiAwixSxbuW1Whgoo5tKWbGkPgo4WcM4bES8lU+MfO4ybQ==
+desk-display 17 3.0-alpha5
+3773296
+8c7e805df6f6e028cd7f9595e2d8bfdb334f7f435c5c5669f69aadcfcc09296b
+desk-display-3.0-alpha5.bin
+Voice commands are ignored just after a restart and during the display's own chimes.
+MEQCIQDo1/qcFcPYOsYS/Raa0j+C6kHjcH9fKI6VsWVrCbg3kAIfIDGJM6iVSv60Y8VqCxG5oyTGE8vZsnouB18qEmXCow==
