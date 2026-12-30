@@ -1,0 +1,6 @@
+desk-display 2
+3594560
+fff3603c4444f7696df38b6806b07cc8439acc3453f50872e68d76848a4480d5
+desk-display-2.bin
+Test of updating over the internet. Nothing else has changed.
+MEUCIQD4OLgDfrnwXtxr5xp+wofxw3IqmxCWxOJb7Fqt9rpGBwIgIswGNL9rWVGE/XkgKx8qDsARH3WzUVtqzmnG+7CBX/E=
