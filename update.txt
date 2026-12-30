@@ -1,6 +1,6 @@
-desk-display 12 2.9
-3721728
-5a185562f0a8f70fbec9cbb635458b7aa59b040b924cc37b69e72c16e096f6f7
-desk-display-2.9.bin
-Follow your sports teams, hands-free jokes, and a steadier button beep.
-MEQCIHIRYG4m2kCjzyFBRBNgRZwmYDvngv5Dz+Fb9MgWOg3aAiBwApxaEzFbZahpMph05G5ssh8sf0SWA0UrUhJ4BDZu2g==
+desk-display 13 3.0-alpha
+3764768
+43d6a34b58f57583b20089afaeefeff9d01ff68ee35c90f7ac76311e09e214a7
+desk-display-3.0-alpha.bin
+Morning briefing, a simpler config page, power icon, market pop-ups and new section names.
+MEYCIQDc3uamTdWECYOBPahMajtC1dnpGOsnsLHIJsAuxmnEWgIhAPInSWDrt4yed6FywZggsaPMIia6Z5EXsjluHj4vAhYx
