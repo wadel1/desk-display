@@ -1,6 +1,6 @@
-desk-display 8 2.5
-3619008
-62a0815c1f61f74049caaee172d7b7b6ac658199233277a5af20e333f13435bf
-desk-display-2.5.bin
-Jokes are ready to read with no wait. More free memory, which should stop the restarts.
-MEUCIGDSwEYFLETi4EdwAvO2r4eGXa29802MULQEbeZ6VyAYAiEA/6L9PdtZVG6jJV5s9yappTZlmDZI/86ScBAcJ4qcTMA=
+desk-display 9 2.6
+3624208
+c555cde84cd90e26952982fd39d45fbafc40dbf87a5e156a004a9b02ac3d3e19
+desk-display-2.6.bin
+New performance page: processor, memory, temperature, Wi-Fi and running time.
+MEUCIQDVJ+OQbnysg3bE19WRft0BOmiUDTxaONDjpzNqXtBckwIgf8ropylDatSgivD9pSfYZAG5ORCJXi/wzagqP9ecW4A=
