@@ -1,6 +1,6 @@
-desk-display 15 3.0-alpha3
-3771552
-f7a6f332b470222da1d660500837f6e3b3707bde9c727127b0739856fe86d520
-desk-display-3.0-alpha3.bin
-Smoother reading of the morning briefing, and team logos that load more reliably.
-MEUCIQD0392HjNBSP+BABlw06/+oFEUAVaSPIlrNDr/cbJG13QIgSpc6dlwlJT32/ZNrAatW7NC+fVxkBN51jGW2p+XYw/g=
+desk-display 16 3.0-alpha4
+3772416
+db5632f6f3d54552c69be7b90d0631d5e993015674762b5f577e0adb9b7e0a1d
+desk-display-3.0-alpha4.bin
+Much shorter waits between the parts of the morning briefing.
+MEQCIGAc2fI9XzxyS+a5rZNwCX5po/TVl4QzY+oRLypqXLYcAiAwixSxbuW1Whgoo5tKWbGkPgo4WcM4bES8lU+MfO4ybQ==
