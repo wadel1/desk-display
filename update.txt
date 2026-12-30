@@ -1,6 +1,6 @@
-desk-display 14 3.0-alpha2
-3770064
-5a09a01c98501b71f9d539c7181afe19d831a385e5e83c5cccafb3af8c67adf4
-desk-display-3.0-alpha2.bin
-Team logos, a faster and more reliable morning briefing with your name, and a fix for a rare restart.
-MEQCIC0G0/9ZQ8WDuxjjRbTp0/Tpa4YglonqVBUbog/O6feMAiBfahJZ5o+o26P2ySXMlHhvoDKnVePV9KcG6tqUdqnX4g==
+desk-display 15 3.0-alpha3
+3771552
+f7a6f332b470222da1d660500837f6e3b3707bde9c727127b0739856fe86d520
+desk-display-3.0-alpha3.bin
+Smoother reading of the morning briefing, and team logos that load more reliably.
+MEUCIQD0392HjNBSP+BABlw06/+oFEUAVaSPIlrNDr/cbJG13QIgSpc6dlwlJT32/ZNrAatW7NC+fVxkBN51jGW2p+XYw/g=
