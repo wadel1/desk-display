@@ -1,6 +1,6 @@
-desk-display 13 3.0-alpha
-3764768
-43d6a34b58f57583b20089afaeefeff9d01ff68ee35c90f7ac76311e09e214a7
-desk-display-3.0-alpha.bin
-Morning briefing, a simpler config page, power icon, market pop-ups and new section names.
-MEYCIQDc3uamTdWECYOBPahMajtC1dnpGOsnsLHIJsAuxmnEWgIhAPInSWDrt4yed6FywZggsaPMIia6Z5EXsjluHj4vAhYx
+desk-display 14 3.0-alpha2
+3770064
+5a09a01c98501b71f9d539c7181afe19d831a385e5e83c5cccafb3af8c67adf4
+desk-display-3.0-alpha2.bin
+Team logos, a faster and more reliable morning briefing with your name, and a fix for a rare restart.
+MEQCIC0G0/9ZQ8WDuxjjRbTp0/Tpa4YglonqVBUbog/O6feMAiBfahJZ5o+o26P2ySXMlHhvoDKnVePV9KcG6tqUdqnX4g==
