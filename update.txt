@@ -1,6 +1,6 @@
-desk-display 25 3.0
-3798304
-cab59f120d383836fd8cd9a91f319b2eb7ce52a5e3f379722c6c71532172fd89
-desk-display-3.0.bin
-Meet Deskwise: a new name, an owl, and a battery level that knows when it is full.
-MEUCIQDIWTP6rvAU6IJAdOWETd9IoEhnHChwQm1+WxKyW4LP4wIgeKkPSde3iihizMyYwJ3Yh/XB9Ye13kXW7RD9UgP6JUk=
+desk-display 26 3.0.1
+3798432
+04037ce1441fb9a8fbc3d3be7045ecac50a49ac956bc292ad2b6e86a3d1a540e
+desk-display-3.0.1.bin
+The battery shows 100% when it is full, also after a restart.
+MEUCIQC6JGlw8UAf5/+1lVsnenQzdR06MBcEvL5olfC94wyVgwIgZqUTuO6Nkq8RbRR6ZrlBYSiYjFB0Hs9BAH+9v+Uh9co=
