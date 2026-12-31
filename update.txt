@@ -1,6 +1,6 @@
-desk-display 19 3.0-beta
-3776816
-7636574784cf1c121f0d2e99e62d68986fa50d110d76db9b4b8db91abba72de3
-desk-display-3.0-beta.bin
-The first beta of 3.0. It keeps a battery log, and notices sooner when it is plugged in or unplugged.
-MEQCIHbzyB3gaepbgaD3hFwDC77G9xflnsoKqVYxku+1jRFeAiBHtzajJBWHm9BMFckDnBNgW3/jJpuH7Z7FJxnrrFDZ+Q==
+desk-display 20 3.0-beta2
+3779232
+9cd60832afb8b6b1ef674568e81f91704a4ffe08281dcae410200ab6c76862fe
+desk-display-3.0-beta2.bin
+The battery level next to its icon, a bolt while plugged in, and a password for updates over Wi-Fi.
+MEYCIQCyfJH+fxQLeBVRbVG9PUHzkM3/c7+4BfBRc8wHyYCqxQIhAPzRNCXsTTG1slFcCBniw3kd4sZ+TdITOT1lWvxkYPIx
