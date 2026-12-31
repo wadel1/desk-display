@@ -1,6 +1,6 @@
-desk-display 18 3.0-alpha6
-3774512
-46ae91dc875288bf977c23b52bf2cf80752adeba322a7f3b25b26f4c72921d2d
-desk-display-3.0-alpha6.bin
-Listening for voice commands is now off unless you turn it on, and memory is tidied up after use.
-MEQCIGSdF8mBh7DU0PNrudEbNi48kbQ9fBxv7CvvfTehk1nhAiAzUrbRyvo/VCND2i42n4R+4T6zWvwdamgNZEzslOwmxA==
+desk-display 19 3.0-beta
+3776816
+7636574784cf1c121f0d2e99e62d68986fa50d110d76db9b4b8db91abba72de3
+desk-display-3.0-beta.bin
+The first beta of 3.0. It keeps a battery log, and notices sooner when it is plugged in or unplugged.
+MEQCIHbzyB3gaepbgaD3hFwDC77G9xflnsoKqVYxku+1jRFeAiBHtzajJBWHm9BMFckDnBNgW3/jJpuH7Z7FJxnrrFDZ+Q==
