@@ -1,6 +1,6 @@
-desk-display 17 3.0-alpha5
-3773296
-8c7e805df6f6e028cd7f9595e2d8bfdb334f7f435c5c5669f69aadcfcc09296b
-desk-display-3.0-alpha5.bin
-Voice commands are ignored just after a restart and during the display's own chimes.
-MEQCIQDo1/qcFcPYOsYS/Raa0j+C6kHjcH9fKI6VsWVrCbg3kAIfIDGJM6iVSv60Y8VqCxG5oyTGE8vZsnouB18qEmXCow==
+desk-display 18 3.0-alpha6
+3774512
+46ae91dc875288bf977c23b52bf2cf80752adeba322a7f3b25b26f4c72921d2d
+desk-display-3.0-alpha6.bin
+Listening for voice commands is now off unless you turn it on, and memory is tidied up after use.
+MEQCIGSdF8mBh7DU0PNrudEbNi48kbQ9fBxv7CvvfTehk1nhAiAzUrbRyvo/VCND2i42n4R+4T6zWvwdamgNZEzslOwmxA==
