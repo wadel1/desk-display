@@ -1,6 +1,6 @@
-desk-display 22 3.0-beta4
-3783680
-c28097cc5c5f64484cedfe79f13ad29647ddafe1a594d8fc23d6f12623fafceb
-desk-display-3.0-beta4.bin
-A steadier battery level, and it sees the plug go in or out in about two seconds.
-MEUCIQDdo0/y/82peBCg4HYYK5VBVnai91xCTVpTXvInmFU5nQIgSbAv/7QnDlqqEkaAkGq/QbSsM8QEMErI1TMaG91EOKI=
+desk-display 23 3.0-beta5
+3784560
+e598326c662eb738fd3715133678fdae337678b45d1589f46e965a373dfe6c08
+desk-display-3.0-beta5.bin
+Joins the strongest Wi-Fi unit, softer clicks, and a cash register for the market.
+MEYCIQDjlgvc1tmoRhCVzOd8d0lbkuePZxSIqgj+iUrQ2CgtLQIhAIZ3tfyRi964tnsxHspUxm2WthlZp8+5OFGBKzl2X4kW
