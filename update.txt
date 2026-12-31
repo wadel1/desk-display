@@ -1,6 +1,6 @@
-desk-display 23 3.0-beta5
-3784560
-e598326c662eb738fd3715133678fdae337678b45d1589f46e965a373dfe6c08
-desk-display-3.0-beta5.bin
-Joins the strongest Wi-Fi unit, softer clicks, and a cash register for the market.
-MEYCIQDjlgvc1tmoRhCVzOd8d0lbkuePZxSIqgj+iUrQ2CgtLQIhAIZ3tfyRi964tnsxHspUxm2WthlZp8+5OFGBKzl2X4kW
+desk-display 24 3.0-beta6
+3790720
+3d1d56ace694cd2d1516f1347bd4c32819e5ae069d5c91725d6280c30bf80af2
+desk-display-3.0-beta6.bin
+The settings page shows how to add itself to a phone or a computer, like an app.
+MEQCIFv26UCXbkPPKnLT+1kjDac39G1hvuAbaOfE6veTLHOsAiBk7iWIDr1ijSR4nX2uCmnn96o1E0kZRsyPk3O/zm7ItA==
