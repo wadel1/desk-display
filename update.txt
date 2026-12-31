@@ -1,6 +1,6 @@
-desk-display 26 3.0.1
-3798432
-04037ce1441fb9a8fbc3d3be7045ecac50a49ac956bc292ad2b6e86a3d1a540e
-desk-display-3.0.1.bin
-The battery shows 100% when it is full, also after a restart.
-MEUCIQC6JGlw8UAf5/+1lVsnenQzdR06MBcEvL5olfC94wyVgwIgZqUTuO6Nkq8RbRR6ZrlBYSiYjFB0Hs9BAH+9v+Uh9co=
+desk-display 27 3.0.2
+3798592
+bf75cd69f63579e6532791f6bb1f2575182eccd877ca475cdcf7ea70505a324e
+desk-display-3.0.2.bin
+It also sees the plug go out when the battery is full.
+MEQCIEAbA3b8kZexBR3zEBttXfM2UKPElwmJztycCVQI2S1NAiBSTz5L09UFO8fLridGxXPojR/q1t4nMmzLBxj3u986Zg==
