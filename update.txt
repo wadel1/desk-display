@@ -1,6 +1,6 @@
-desk-display 20 3.0-beta2
-3779232
-9cd60832afb8b6b1ef674568e81f91704a4ffe08281dcae410200ab6c76862fe
-desk-display-3.0-beta2.bin
-The battery level next to its icon, a bolt while plugged in, and a password for updates over Wi-Fi.
-MEYCIQCyfJH+fxQLeBVRbVG9PUHzkM3/c7+4BfBRc8wHyYCqxQIhAPzRNCXsTTG1slFcCBniw3kd4sZ+TdITOT1lWvxkYPIx
+desk-display 21 3.0-beta3
+3783072
+efebfd41461ce63852621ce6216266fcf24e6f26d78e408feec8e44582c8d47f
+desk-display-3.0-beta3.bin
+The battery level is now inside its icon, and nothing installs while the battery is below 30%.
+MEUCIAReLKDDX3egc0N8b31HsIFmoFvDEvFdysQvAO5u/Ak8AiEAnRP/jz+6et/lIWpuDhppaCOhkhkK4npsGbvPY8b2h3M=
