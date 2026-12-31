@@ -1,6 +1,6 @@
 # desk-display
 
-Program updates for the Desk Display. The display looks here for new versions by itself.
+Program updates for Deskwise, a desk display. The display looks here for new versions by itself.
 
 - `update.txt` says which version is newest and carries its signature.
 - `desk-display-*.bin` is the program, named after its version.
