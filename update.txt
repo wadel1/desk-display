@@ -1,6 +1,6 @@
-desk-display 30 3.0.5
-3799840
-649961af97bf7b5f9658cde6108c0041a7e416d7a81b0f1f437408d3cd551dc3
-desk-display-3.0.5.bin
-Better battery level and warning, and a battery log that holds a full charge and a full run
-MEQCIDgYMc9rVcAPEEtsMy3rDIN//4ZBgerwgo9Ne1kJHiy5AiB9B6WmusBi7x3PCOvKkbzdPCttU5wfwGIi77MdiO/bbA==
+desk-display 31 3.0.6
+3801056
+5577ca865c3bd8f5b9c12517ae525428c3b922a667ca20f5cb5b02ab6fdb3afd
+desk-display-3.0.6.bin
+Battery no longer shows 100% too early, and the battery log has its own place so nothing gets lost
+MEYCIQCvNzv5PUQKUvDR75Bnag+Prauqw5GckrutRPwe0e0TzAIhANhdORV3e2PBPs98pEmkUTDAhJJYtjh0ZMFZuuRvUTHZ
