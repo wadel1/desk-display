@@ -1,6 +1,6 @@
-desk-display 29 3.0.4
-3799744
-0d882b8de37f93b4966be2c4618178367e7639b7110cd68190a14092019e0e65
-desk-display-3.0.4.bin
-Better battery level, earlier low battery warning, and plugged in shows right after the battery ran empty
-MEQCICzor9/33fOATSPQrQweByBiryj9AL7ERHLSwOotk5/IAiAYxzHRSfbCOAU9oN1obTrNiPuh5pyC/KRGv7xAE4oFyw==
+desk-display 30 3.0.5
+3799840
+649961af97bf7b5f9658cde6108c0041a7e416d7a81b0f1f437408d3cd551dc3
+desk-display-3.0.5.bin
+Better battery level and warning, and a battery log that holds a full charge and a full run
+MEQCIDgYMc9rVcAPEEtsMy3rDIN//4ZBgerwgo9Ne1kJHiy5AiB9B6WmusBi7x3PCOvKkbzdPCttU5wfwGIi77MdiO/bbA==
