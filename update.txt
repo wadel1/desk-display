@@ -1,6 +1,6 @@
-desk-display 28 3.0.3
-3799008
-9c268db15e2d84cd14aef2746b8c58b44eed1490a8523535fc8373346be97e98
-desk-display-3.0.3.bin
-The QR code and new shortcuts use deskwise.local, which never changes.
-MEUCIQD834cZmK9RLrnULcQ67ZfCHkqd07cK0uLO20ZNtxFYFgIgGirx7aH8T4B9OWEI0dAkPzRfRwrFVVb+v3GMEOMd++g=
+desk-display 29 3.0.4
+3799744
+0d882b8de37f93b4966be2c4618178367e7639b7110cd68190a14092019e0e65
+desk-display-3.0.4.bin
+Better battery level, earlier low battery warning, and plugged in shows right after the battery ran empty
+MEQCICzor9/33fOATSPQrQweByBiryj9AL7ERHLSwOotk5/IAiAYxzHRSfbCOAU9oN1obTrNiPuh5pyC/KRGv7xAE4oFyw==
